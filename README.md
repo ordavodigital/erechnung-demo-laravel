@@ -146,6 +146,7 @@ Die Versionen sind bewusst exakt gepinnt.
 - Die KoSIT-Prüfung bezieht sich auf das XML. Die PDF/A-Konformität der PDF selbst wird nicht geprüft;
   für den Produktiveinsatz empfiehlt sich zusätzlich z. B. [veraPDF](https://verapdf.org/).
 - Schwesterprojekt mit .NET: <https://github.com/ordavodigital/erechnung-demo-dotnet>
+- Schwesterprojekt E-Rechnung → DATEV-Export (EXTF-Buchungsstapel): <https://github.com/ordavodigital/erechnung-datev-dotnet>
 
 ## Kontakt
 
@@ -162,3 +163,4 @@ XML is parsed safely (no DTDs/XXE), and there is no database, CDN or tracking. S
 to `.env`, `php artisan key:generate`, download the validator into `tools/` (see above), `php artisan serve`.
 Run `php artisan test` for the test suite. All data is fictitious; this is not tax advice. Licensed under MIT.
 Sister project in .NET: <https://github.com/ordavodigital/erechnung-demo-dotnet>
+Sister project for the DATEV export (EXTF): <https://github.com/ordavodigital/erechnung-datev-dotnet>
